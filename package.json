@@ -7,7 +7,8 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "pdf-to-excel": "tsx src/scripts/pdf-to-excel.ts"
   },
   "dependencies": {
     "@astrojs/netlify": "^6.2.3",
@@ -16,19 +17,23 @@
     "@netlify/blobs": "^8.2.0",
     "@netlify/functions": "^2.8.2",
     "@tailwindcss/vite": "^4.0.14",
+    "@types/pdf-parse": "^1.1.5",
     "@types/react": "^18.2.79",
     "@types/react-dom": "^18.2.25",
     "astro": "^5.5.3",
     "blobshape": "^1.0.0",
     "marked": "^13.0.0",
     "marked-shiki": "^1.2.0",
+    "pdf-parse": "^1.1.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "tailwindcss": "^4.0.14",
-    "unique-names-generator": "^4.7.1"
+    "unique-names-generator": "^4.7.1",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@types/blobshape": "^1.0.3",
-    "@types/node": "^20.12.7"
+    "@types/node": "^20.12.7",
+    "tsx": "^4.20.6"
   }
 }
